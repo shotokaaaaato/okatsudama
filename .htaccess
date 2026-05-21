@@ -1,0 +1,14 @@
+<IfModule mod_geoip.c>
+    GeoIPEnable On
+    GeoIPDBFile /usr/share/GeoIP/GeoIP.dat Standard
+
+    SetEnvIf GEOIP_COUNTRY_CODE JP AllowCountry
+
+    # 日本以外の国からのアクセスを禁止
+    <RequireAll>
+        Require env AllowCountry
+    </RequireAll>
+</IfModule>
+
+# GeoIPモジュールが無効な場合のエラー対応
+ErrorDocument 403 "Access Forbidden: This website is restricted to visitors from Japan."

@@ -1,0 +1,262 @@
+@charset "utf-8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Mochiy Pop One", serif;
+}
+
+
+
+/* -----------TOP-----------*/
+.content_top{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: fit-content;
+    line-height: 1.8;
+    transition: .5s;
+    padding: 0 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.content_top_tyuui{
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+
+@media screen and (max-width:640px) {
+    .content_top{
+        text-align: left;
+    }
+    
+}
+
+/* ベースボタンスタイル */
+.button-cute {
+    display: block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    width: fit-content;
+    margin: 50px auto;
+    color: #333;
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* ホバースタイル */
+.button-cute:hover {
+    background: linear-gradient(45deg, #fad0c4, #ff9a9e);
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* アクティブスタイル */
+.button-cute:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+/* -----------おかつ玉-----------*/
+.cls-1 {
+    fill: #fff;
+}
+
+.cls-2 {
+    fill: #cf955b;
+}
+
+.cls-3 {
+    fill: red;
+}
+
+.cls-4 {
+    fill: #b3b3b3;
+}
+
+.cls-6 {
+    fill: #fbb03b;
+}
+
+.info_content{
+    display: none;
+}
+
+#okatsudama_all {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    max-width: 350px;
+    height: fit-content;
+    transition: .5s;
+    border: solid 1px #333;
+    z-index: 1;
+}
+
+
+
+#okatsudama_text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40px;
+    margin: auto;
+    width: fit-content;
+    font-size: 40px;
+    writing-mode: vertical-rl;
+}
+
+#okatsudama_button{
+    cursor: pointer;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 40px;
+    margin: auto;
+    width: fit-content;
+    font-size: 20px;
+    text-align: center;
+    background: rgb(255, 87, 51);
+    color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 1px 10px 1px orange;
+    animation: okatsudama_button 2s 0s infinite linear;
+}
+
+#okatsudama_button:hover{
+    background: #fff;
+    color: rgb(255, 87, 51);
+    box-shadow: 0px 1px 10px 1px orange;
+}
+
+@keyframes okatsudama_button{
+    100%{
+        box-shadow: 0px 1px 10px 1px red;
+    }
+}
+
+#okatsudama_wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#okatsudama_left, #okatsudama_right {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 50%;
+}
+
+#okatsudama_left {
+    left: 0;
+}
+
+.okatsudama_left_bg {
+    fill: #fff;
+    z-index: -1;
+}
+
+#okatsudama_right {
+    right: 0;
+}
+
+.okatsudama_right_bg {
+    fill: #fff;
+}
+
+.tyusen_content{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    width: 90%;
+    max-width: 350px;
+    height: fit-content;
+    transition: .5s;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 15px;
+    z-index: 1;
+}
+
+.tyusen_content_ng{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    width: 90%;
+    max-width: 350px;
+    height: fit-content;
+    transition: .5s;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 15px;
+    z-index: -1;
+}
+
+.tyusen_content strong{
+    font-size: 24px;
+    color: red;
+}
+
+.tyusen_content a{
+    color: orange;
+}
+
+.tyusen_content_end_bg{
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height: 100vh;
+    background: #fff;
+    z-index: 1;
+}
+
+.tyusen_content_end{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    height:fit-content;
+    line-height: 1.8;
+    transition: .5s;
+    text-align: center;
+    font-size: 20px;
+}
+
+.content2{
+margin: 10px 0;
+}
+
+
